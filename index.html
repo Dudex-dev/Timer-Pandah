@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="estilos.css">
+<title>Cronômetro CT Pandah Jiu-Jitsu</title>
+</head>
+<body>
+
+<div class="container">
+
+<img src="logo-pandah.jpeg" class="logo">
+
+<h1>CT PANDAH JIU-JITSU</h1>
+
+<div id="status" class="status fight">
+PRONTO
+</div>
+
+<div class="round">
+ROUND <span id="round">1</span>
+</div>
+
+<div class="timer" id="timer">
+05:00
+</div>
+
+<div class="progress">
+<div class="progress-bar" id="progressBar"></div>
+</div>
+
+<div class="settings">
+
+<div class="card">
+<label>Rounds</label>
+<input type="number" id="rounds" value="5">
+</div>
+
+<div class="card">
+<label>Luta (min)</label>
+<input type="number" id="fightTime" value="5">
+</div>
+
+<div class="card">
+<label>Descanso (min)</label>
+<input type="number" id="restTime" value="1">
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button class="start" onclick="startTimer()">
+INICIAR
+</button>
+
+<button class="pause" onclick="pauseTimer()">
+PAUSAR
+</button>
+
+<button class="reset" onclick="resetTimer()">
+REINICIAR
+</button>
+
+<button class="full" onclick="toggleFullscreen()">
+TELA CHEIA
+</button>
+
+</div>
+
+<div class="footer">
+CT Pandah Jiu-Jitsu • Rio Largo - AL
+</div>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
